@@ -47,7 +47,7 @@ CREATE TABLE board (
 
 - content(본문 내용) —> 상세보기 할때만 사용
 ```sql
-CREATE TABLE content (
+CREATE TABLE board_body (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     board_id bigint(20) NOT NULL,
     content longtext,
