@@ -51,7 +51,8 @@ CREATE TABLE content (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     board_id bigint(20) NOT NULL,
     content longtext,
-    FOREIGN KEY (board_id) REFERENCES board(id)
+    FOREIGN KEY (board_id) REFERENCES board(id),
+    UNIQUE (board_id)
 );
 ```
 
