@@ -36,7 +36,7 @@ CREATE TABLE board (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     origin_id bigint(20),
     depth bigint(20),
-    reply_order bigint(20),
+    reply_seq bigint(20),
     category varchar(20),
     member_id bigint(20),
     title varchar(100),
@@ -62,7 +62,7 @@ CREATE TABLE comment (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     member_id bigint(20),
     board_id bigint(20),
-    content text,
+    seq text,
     reg_date date,
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (board_id) REFERENCES board(id)
