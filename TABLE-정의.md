@@ -57,12 +57,13 @@ CREATE TABLE board_body (
 ```
 
 - comment(댓글)
-```sql
 CREATE TABLE comment (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    member_id bigint(20),
-    board_id bigint(20),
-    seq text,
+    board_id bigint(20),  -- 어떤 게시글에 대한 댓글인지
+    parent_id bigint(20), -- parent_id가 NULL이면 댓글, NULL이 아니면(parent_id를 갖고 있으면) 대댓글
+    seq bigint(20),       -- 한 댓글에 대한 대댓글끼리의 순서
+    member_id bigint(20), -- 어떤 member가 작성한 댓글인지
+    content text,         -- 댓글 내용
     reg_date date,
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (board_id) REFERENCES board(id)
