@@ -14,9 +14,9 @@ CREATE TABLE member (
 - member_permission
 ```sql
 CREATE TABLE member_permission (
-    id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    member_id bigint(20),
-    permission_id bigint(20),
+    member_id bigint(20) NOT NULL,
+    permission_id bigint(20) NOT NULL,
+    PRIMARY KEY (`permission_id`, `member_id`),
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (permission_id) REFERENCES permission(id)
 );
