@@ -6,8 +6,8 @@
 ```sql
 CREATE TABLE member (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    name bigint(20),
-    password bigint(20)
+    name varchar(20),
+    password varchar(20)
 );
 ```
 
