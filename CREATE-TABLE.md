@@ -61,9 +61,11 @@ CREATE TABLE board_body (
 CREATE TABLE comment (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     member_id bigint(20),
+    board_id bigint(20),
     content text,
     reg_date date,
-    FOREIGN KEY (member_id) REFERENCES member(id)
+    FOREIGN KEY (member_id) REFERENCES member(id),
+    FOREIGN KEY (board_id) REFERENCES board(id)
 );
 ```
 
