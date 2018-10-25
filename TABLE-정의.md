@@ -57,6 +57,7 @@ CREATE TABLE board_body (
 ```
 
 - comment(댓글)
+```sql
 CREATE TABLE comment (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     board_id bigint(20),  -- 어떤 게시글에 대한 댓글인지
