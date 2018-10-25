@@ -11,6 +11,14 @@ CREATE TABLE member (
 );
 ```
 
+- permission(권한)
+```sql
+CREATE TABLE permission (
+    id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    name varchar(20)
+);
+```
+
 - member_permission
 ```sql
 CREATE TABLE member_permission (
@@ -19,14 +27,6 @@ CREATE TABLE member_permission (
     PRIMARY KEY (`permission_id`, `member_id`),
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (permission_id) REFERENCES permission(id)
-);
-```
-
-- permission(권한)
-```sql
-CREATE TABLE permission (
-    id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    name varchar(20)
 );
 ```
 
