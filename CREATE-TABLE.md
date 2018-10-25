@@ -45,7 +45,7 @@ CREATE TABLE board (
 );
 ```
 
-- content(본문 내용) —> 상세보기 할때만 사용
+- board_body(본문 내용) —> 상세보기 할때만 사용
 ```sql
 CREATE TABLE board_body (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
