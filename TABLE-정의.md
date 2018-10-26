@@ -61,9 +61,8 @@ CREATE TABLE board (
 ```sql
 CREATE TABLE board_body (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    board_id bigint(20) NOT NULL,
     content longtext,  -- 게시글 본문 내용
-    FOREIGN KEY (board_id) REFERENCES board(id),
+    FOREIGN KEY (id) REFERENCES board(id),
     UNIQUE (board_id)
 );
 ```
