@@ -6,7 +6,7 @@
 ```sql
 CREATE TABLE member (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    name varchar(20),
+    name varchar(20),      -- 회원가입 시 입력한 ID
     password varchar(20),
     UNIQUE (name)
 );
@@ -35,13 +35,13 @@ CREATE TABLE member_permission (
 ```sql
 CREATE TABLE board (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    origin_id bigint(20),
-    depth bigint(20),
-    reply_seq bigint(20),
-    category varchar(20),
-    member_id bigint(20),
-    title varchar(100),
-    reg_date date,
+    origin_id bigint(20),  -- 어떤 글에 대한 답글인지
+    depth bigint(20),      -- For indentation
+    reply_seq bigint(20),  -- 같은 depth인 답글끼리의 순서
+    category varchar(20),  -- 게시판 종류
+    member_id bigint(20),  -- 작성자 id
+    title varchar(100),    -- 글 제목
+    reg_date date,         -- 작성일
     FOREIGN KEY (member_id) REFERENCES member(id)
 );
 ```
@@ -51,7 +51,7 @@ CREATE TABLE board (
 CREATE TABLE board_body (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     board_id bigint(20) NOT NULL,
-    content longtext,
+    content longtext,  -- 게시글 본문 내용
     FOREIGN KEY (board_id) REFERENCES board(id),
     UNIQUE (board_id)
 );
@@ -66,7 +66,7 @@ CREATE TABLE comment (
     seq bigint(20),               -- 한 댓글에 대한 대댓글끼리의 순서
     member_id bigint(20),         -- 어떤 member가 작성한 댓글인지
     content text,                 -- 댓글 내용
-    reg_date date,
+    reg_date date,                -- 댓글 작성일
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (board_id) REFERENCES board(id),
     FOREIGN KEY (parent_comment_id) REFERENCES comment(id)
@@ -74,4 +74,5 @@ CREATE TABLE comment (
 ```
 
 - ~~file(파일 업로드 —> 추후 고민)~~
+
 
