@@ -7,6 +7,7 @@
 CREATE TABLE member (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
     name varchar(20),      -- 회원가입 시 입력한 ID
+    email varchar(20),
     password varchar(20),
     UNIQUE (name)
 );
@@ -20,7 +21,7 @@ CREATE TABLE permission (
 );
 ```
 
-- member_permission
+- member_permission(member-permission pivot table)
 ```sql
 CREATE TABLE member_permission (
     member_id bigint(20) NOT NULL,
@@ -31,6 +32,14 @@ CREATE TABLE member_permission (
 );
 ```
 
+- category(게시판 종류)
+```sql
+CREATE TABLE category (
+    id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
+    name varchar(20)
+);
+```
+
 - board(게시글, 답글) —> board_body와 1:1 관계
 ```sql
 CREATE TABLE board (
@@ -38,11 +47,13 @@ CREATE TABLE board (
     origin_id bigint(20),  -- 어떤 글에 대한 답글인지
     depth bigint(20),      -- For indentation
     reply_seq bigint(20),  -- 같은 depth인 답글끼리의 순서
-    category varchar(20),  -- 게시판 종류
+    category bigint(20),  -- 게시판 종류
     member_id bigint(20),  -- 작성자 id
     title varchar(100),    -- 글 제목
     reg_date date,         -- 작성일
-    FOREIGN KEY (member_id) REFERENCES member(id)
+    ipaddr varchar(20),    -- 작성자의 IP 주소
+    FOREIGN KEY (member_id) REFERENCES member(id),
+    FOREIGN KEY (category) REFERENCES category(id)
 );
 ```
 
@@ -66,6 +77,7 @@ CREATE TABLE comment (
     seq bigint(20),               -- 한 댓글에 대한 대댓글끼리의 순서
     member_id bigint(20),         -- 어떤 member가 작성한 댓글인지
     content text,                 -- 댓글 내용
+    ipaddr varchar(20),           -- 작성자의 IP 주소
     reg_date date,                -- 댓글 작성일
     FOREIGN KEY (member_id) REFERENCES member(id),
     FOREIGN KEY (board_id) REFERENCES board(id),
