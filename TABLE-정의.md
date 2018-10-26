@@ -31,7 +31,7 @@ CREATE TABLE member_permission (
 );
 ```
 
-- board(게시글, 답글) —> content와 1:1 관계
+- board(게시글, 답글) —> board_body와 1:1 관계
 ```sql
 CREATE TABLE board (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
