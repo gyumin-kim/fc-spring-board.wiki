@@ -1,6 +1,6 @@
 # Table 생성
 
-![ERD](https://i.postimg.cc/c4cDytXr/erd.png)
+![ERD](https://i.postimg.cc/CxD4NZXv/erd.png)
 
 - member(회원) —> '회원'과 '권한'은 다대다 관계
 ```sql
