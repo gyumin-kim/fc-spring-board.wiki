@@ -48,7 +48,7 @@ CREATE TABLE board (
     depth bigint(20),      -- For indentation
     reply_seq bigint(20),  -- 같은 depth인 답글끼리의 순서
     category bigint(20),  -- 게시판 종류
-    member_id bigint(20),  -- 작성자 id
+    member_id bigint(20),  -- 작성자 id이게 member의 name이랑 같음
     title varchar(100),    -- 글 제목
     reg_date date,         -- 작성일
     ipaddr varchar(20),    -- 작성자의 IP 주소
