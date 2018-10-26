@@ -6,8 +6,9 @@
 ```sql
 CREATE TABLE member (
     id bigint(20) PRIMARY KEY NOT NULL AUTO_INCREMENT,
-    name varchar(20),
-    password varchar(20)
+    name varchar(20) NOT NULL,
+    password varchar(20),
+    UNIQUE (name)
 );
 ```
 
@@ -73,22 +74,4 @@ CREATE TABLE comment (
 ```
 
 - ~~file(파일 업로드 —> 추후 고민)~~
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
