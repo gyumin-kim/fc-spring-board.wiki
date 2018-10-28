@@ -16,7 +16,7 @@ insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date
                            .
                            .
                            .
-mysql> insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date,ipaddr)values(null,12,0,0,'1',25,'님들 저 오늘 레벨업 했는데 무슨 스킬 찍어야할까요? 추천좀',now(),'145.395.343.33')
+insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date,ipaddr)values(null,12,0,0,'1',25,'님들 저 오늘 레벨업 했는데 무슨 스킬 찍어야할까요? 추천좀',now(),'145.395.343.33')
 여기까지가 원글
 
 
