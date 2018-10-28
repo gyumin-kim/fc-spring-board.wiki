@@ -13,6 +13,9 @@ insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date
 insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date,ipaddr)values(null,9,0,0,'1',22,'저 오늘부로 알바 한달 남았어요!! 축하부탁드릴꼐요',now(),'144.394.343.110.33');
 
 insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date,ipaddr)values(null,10,0,0,'1',23,'오늘 점심 뭐냐...',now(),'144.395.343.110.33');
+                           .
+                           .
+                           .
 
 board sql문에서 쿼리문에서 정리 쿼리
 select * from board order by origin_id desc,reply_seq asc;
