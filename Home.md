@@ -1,4 +1,4 @@
-``sql
+```sql
 board sample data
 insert into board(id,origin_id,depth,reply_seq,category,member_id,title,reg_date,ipaddr)values(null,1,0,0,'1',19,'오늘 참 날씨 좋다잉',now(),'111.394.343.110');
 
