@@ -1,4 +1,4 @@
-*커버 페이지(/) `cover.jsp`  
+**커버 페이지(/)** `cover.jsp`  
                if(로그인 ok){  
                 게시판 목록   
                }else{  
@@ -9,11 +9,11 @@
 
 **회원가입 페이지(/signup)** `signup.jsp`  
 
-*해당 게시판 페이지(/boards=id) `boards.jsp`  
+**해당 게시판 페이지(/boards=id)** `boards.jsp`  
 
-*상세보기 페이지(/board/detail=id) `detail.jsp`  
+**상세보기 페이지(/board/detail=id)** `detail.jsp`  
 
-*상세보기에서 글 수정페이지(/board/detail/modify) `modify.jsp`  
+**상세보기에서 글 수정페이지(/board/detail/modify)** `modify.jsp`  
 
 
 ###준형이가 준 사진보고 만들어봤는데요! 그 사진에서 상세보기 페이지에서 수정이랑  
