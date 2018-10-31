@@ -5,9 +5,9 @@
                 로그인 화면  
                }  
                    --->그 세션으로 하면 되지않을까요?  
-*로그인 페이지(/login) `login.jsp`  
+**로그인 페이지(/login)** `login.jsp`  
 
-*회원가입 페이지(/signup) `signup.jsp`  
+**회원가입 페이지(/signup)** `signup.jsp`  
 
 *해당 게시판 페이지(/boards=id) `boards.jsp`  
 
