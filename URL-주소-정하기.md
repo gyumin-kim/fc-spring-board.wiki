@@ -1,4 +1,4 @@
-커버 페이지(/) `cover.jsp`
+커버 페이지(/) `cover.jsp`  
                if(로그인 ok){  
                 게시판 목록   
                }else{  
