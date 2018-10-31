@@ -1,9 +1,7 @@
+*Service에서는 사용자가 사용할 기능 단위로 메소드를 나눈다.*
+
 ## MemberService
 - 로그인하기
-  - id로 name 찾기
-  - name으로 password 찾기 (**--> 어떤 화면에서 쓰려던 기능이었지?**)
-  - id로 member 찾기
-  - name으로 member 찾기
 - 회원가입하기
 - 회원정보 수정하기
 
