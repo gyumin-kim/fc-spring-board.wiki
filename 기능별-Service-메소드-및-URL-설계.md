@@ -1,3 +1,4 @@
+# Service
 *Service에서는 사용자가 사용할 기능 단위로 메소드를 나눈다.*
 
 ## MemberService
@@ -25,7 +26,9 @@
 
 <br><br>
 ---
-## URL 설계
+
+# URL 설계
+
 ![1](https://i.postimg.cc/MK8vk8Qw/1.png)
 ![2](https://i.postimg.cc/NMHfVNGL/2.png)
 ![3](https://i.postimg.cc/P5XJxzyF/3.png)
